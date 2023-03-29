@@ -1,1 +1,1 @@
-Welcome to the wiki-hexagonal wiki!
+[Requirements](https://github.com/3jins/wiki-hexagonal/wiki/Requirements)
